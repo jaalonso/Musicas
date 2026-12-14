@@ -27,6 +27,7 @@ compartidos y los pendientes.
 + [[https://youtu.be/MFgbBt6jByk][Bach: Cantata BWV 120a]] ~ Masaaki Suzuki (director).
 + [[https://youtu.be/gqKjo_dScys][Bach: Cantata BWV 147]] ~ Nathalie Stutzmann.
 + [[https://youtu.be/GWtoeYznx8E][Bach: Cantata BWV 147]] ~ Netherlands Bach Society.
++ [[https://youtu.be/oTBDWSnXkAg][Bach: Cantata BWV 170]] ~  Philippe Jaroussky (contratenor), Orquesta barroca de Friburgo.
 + [[https://youtu.be/LAfXEGHGNto][Bach: Cantata BWV 170]] ~ Andreas Scholl (alto).
 + [[https://youtu.be/A7Ytj50Q_Ig][Bach: Cantata BWV 17]] ~ Bach Collegium Japan, Masaaki Suzuki.
 + [[https://youtu.be/htUFDPx95lU][Bach: Cantata BWV 17]] ~ Hanna Blazikova (soprano), Robub Blaze (alto), Gerd Türk (tenor) y Peter Kooij (bajo). Bach Collegium de Japón. Dir. Masaaki Suzuki.
@@ -45,6 +46,7 @@ compartidos y los pendientes.
 + [[https://youtu.be/1RV0nzbZTnQ][Bach: Cantata BWV 484]] ~ Michaela Riener (mezzosoprano) y Menno van Delft (órgano).
 + [[https://youtu.be/QyAXurSeKMU][Bach: Cantata BWV 49 (duetto)]] ~ Hanna Blazikova (soprano) y Peter Kooij (bajo). Bach Collegium de Japón. Dir. Masaaki Suzuki.
 + [[https://youtu.be/QyAXurSeKMU][Bach: Cantata BWV 49]] ~ Bach Collegium Japan, Masaaki Suzuki.
++ [[https://youtu.be/QyAXurSeKMU][Bach: Cantata BWV 49]] ~ Bach collegium de Japón, Dir. Masaaki Suzuki.
 + [[https://youtu.be/wYC53466Y2c][Bach: Cantata BWV 49]] ~ Dorothee Mields (soprano) y Andreas Wolf (bajo).
 + [[https://youtu.be/FAxEGo-dFeA][Bach: Cantata BWV 721]] — Víkingur Ólafsson (piano).
 + [[https://youtu.be/-TrFV1qOP9g][Bach: Cantata BWV 83]] ~ Fundación J.S. Bach, Rudolf Lutz (director), Markus Flaig (bajo).
@@ -72,6 +74,7 @@ compartidos y los pendientes.
 + [[https://youtu.be/XcsfDxojdV8][Bach: Concierto para clavecín n.° 1 en re menor]] ~ Jean Rondeau.
 + [[https://youtu.be/DWTUvqY1-vM][Bach: Concierto para clavecín, cuerdas y bajo continuo n.º 1, BWV 1052]] ~ Trevor Pinnock.
 + [[https://youtu.be/VV6BYic8AJ0][Bach: Concierto para clavecín, cuerdas y bajo continuo n.º 5]] ~ Trevor Pinnock · The English Concert
++ [[https://youtu.be/whuq0kEVGE0][Bach: Concierto para dos claves, cuerda y continuo BWV 1060]] ~ Masaaki Suzuki y Masato Suzuki (claves). Bach collegium de Japón. Dir. Masaaki Suzuki.
 + [[https://youtu.be/9A2YSn_duR4][Bach: Concierto para teclado n.º 1]] ~ Beatrice Rana (piano).
 + [[https://youtu.be/h7qtyCl7ysE][Bach: Concierto para teclado n.º 1]] ~ Glenn Gould (piano) y Leonard Bernstein (dirección).
 + [[https://youtu.be/Fe40O80Kmcg][Bach: Concierto para teclado n.º 5]] ~ Beatrice Rana (piano).
@@ -101,6 +104,7 @@ compartidos y los pendientes.
 + [[https://youtu.be/0S5qR66XbHc][Bach: Gavota de la «Suite inglesa» n.º 3]] ~ Martha Argerich (piano).
 + [[https://youtu.be/bcdS2hbpZcY][Bach: Gavotte de la 4ª suite de laúd para guitarra.]] ~ Andrés Segovia.
 + [[https://youtu.be/abnjWrsRy-c][Bach: Giga de la Partita n.º 2, BWV 1004]] ~ Jakob Lebisch (guitarra).
++ [[https://youtu.be/yNNBMkRGXfY][Bach: La Pasión según San Mateo BWV 244]] ~ Dir. John Eliot Gardiner
 + [[https://youtu.be/-b06eO8QQkI][Bach: Libro de Anna Magdalena Bach: “Willst du dein Herz mir schenken (Aria de Giovannini)” BWV 518a]] ~ Griet De Geyter (soprano).
 + [[https://youtu.be/GyU1kuofUXc][Bach: Magnificat en re mayor]] ~ Pablo Heras-Casado (director).
 + [[https://youtu.be/Rz7XWCjsP88][Bach: Minueto en sol mayor BWV 843]] ~ Fernando Lourens (clavecín).
@@ -136,6 +140,7 @@ compartidos y los pendientes.
 + [[https://youtu.be/Ogfd8DSMkRo][Bach: Primer movimiento (coro) de la cantata BWV 33]] ~ Coro y orquesta de la Fundación JS Bach.
 + [[https://youtu.be/w8eVHVblRVA][Bach: Primer movimiento de la suite para violonchelo n.º 6]] ~ Sergey Malov
 + [[https://youtu.be/c_Q3VdkVtok][Bach: Que hermoso está el día]] ~ Bart Naessens (órgano).
++ [[https://youtu.be/_pHscfinsiM][Bach: Sanctus BWV 238]] ~ Coro y orquesta del Collegium vocale de Gante, Dir. Philippe Herreweghe.
 + [[https://youtu.be/5XzZudf5LJ0][Bach: Sarabanda de la partita n.º 1 para violín solo]] ~ Hilary Hahn.
 + [[https://youtu.be/UjRBNFhP_ac][Bach: Seis pequeños preludios para principiantes (n.º 2 BWV 934)]] ~ Anyssa Neumann (piano).
 + [[https://youtu.be/G_VcPUe5Jbg][Bach: Sinfonía (invención en tres partes) n.° 2, BWV 788]] ~ Till Fellner (piano).
@@ -155,12 +160,14 @@ compartidos y los pendientes.
 + [[https://youtu.be/HbCJfATyROY][Bach: Sonata para violín n.º 1 en sol menor, BWV 1001]] ~ Maxim Vengerov (violín).
 + [[https://youtu.be/jkwl9YkT2zc][Bach: Sonata para violín n.º 3, BWV 1005]] ~ Hilary Hahn (violín).
 + [[https://youtu.be/UXDVB-glRKw][Bach: Sonata para violín solo n.º 3 BWV 1005 (Allegro assai)]] ~ Hilary Hahn (violín).
++ [[https://youtu.be/Z4UxtHjs79M][Bach: Sonata para violín y clave n.º 1 BWV 1014]] ~ Fabio Biondi (violín) y Rinaldo Alessandrini (clave).
 + [[https://youtu.be/FDCTTnrRcjw][Bach: Suite en mi mayor BWV 1006]] ~ Drew Henderson (guitarra).
 + [[https://youtu.be/rzQnPyJx3hA][Bach: Suite francesa n.º 4]] ~ David Fray (piano).
 + [[https://youtu.be/lXQ415rMtbM][Bach: Suite obertura n.º 2 BWV 1067]] ~ Orquesta barroca de Friburgo.
 + [[https://youtu.be/w2ayoRwHEmo][Bach: Suite obertura n.º 3 BWV 1068]] ~ Boston baroque, Dir. Martin Pearlman.
 + [[https://youtu.be/su0MMGllWy0][Bach: Suite orquestal n.º 3, BWV 1068: II. Aire]] ~ Nikolaus Harnoncourt (director).
 + [[https://youtu.be/xGWe2xlvfLs][Bach: Suite para violoncello solo n.º 1 BWV 1010]] ~ Jean-Guihen Queyras (violoncello).
++ [[https://youtu.be/TNWsvMU-zfw?][Bach: Suite para violoncello solo n.º 5 BWV 1011 (Sarabanda)]] ~ Yo-Yo Ma (violoncello).
 + [[https://youtu.be/MyPt0VAWyKM][Bach: Suite para violonchelo n.º 1]] ~ Kim Jin-Kyung (violoncello).
 + [[https://youtu.be/mr5AbGPByu8][Bach: Suite para violonchelo n.º 1]] ~ Sedef Erçetin.
 + [[https://youtu.be/1prweT95Mo0][Bach: Suite para violonchelo n.º 1]] ~ Yo-Yo Ma (violoncello).
@@ -410,13 +417,6 @@ compartidos y los pendientes.
 + [[https://youtu.be/tQxINIyBejY][Williams: Fantasía sobre Greensleeves]] ~ Academy of St Martin in the Fields
 
 * Pendientes
-+ [[https://youtu.be/yNNBMkRGXfY][Bach: La Pasión según San Mateo BWV 244]] ~ Dir. John Eliot Gardiner
-+ [[https://youtu.be/QyAXurSeKMU][Bach: Cantata BWV 49]] ~ Bach collegium de Japón, Dir. Masaaki Suzuki.
-+ [[https://youtu.be/whuq0kEVGE0][Bach: Concierto para dos claves, cuerda y continuo BWV 1060]] ~  Masaaki Suzuki y Masato Suzuki (claves). Bach collegium de Japón. Dir. Masaaki Suzuki.
-+ [[https://youtu.be/oTBDWSnXkAg][Bach: Cantata BWV 170]] ~  Philippe Jaroussky (contratenor), Orquesta barroca de Friburgo.
-+ [[https://youtu.be/Z4UxtHjs79M][Bach: Sonata para violín y clave n.º 1 BWV 1014]] ~ Fabio Biondi (violín) y Rinaldo Alessandrini (clave).
-+ [[https://youtu.be/_pHscfinsiM][Bach: Sanctus BWV 238]] ~ Coro y orquesta del Collegium vocale de Gante, Dir. Philippe Herreweghe.
-+ [[https://youtu.be/TNWsvMU-zfw?][Bach: Suite para violoncello solo n.º 5 BWV 1011 (Sarabanda)]] ~ Yo-Yo Ma (violoncello).
 + [[https://youtu.be/B-ztWhytBiM][Bach: Sinfonías a 3 voces BWV 797]] ~ Till Fellner (piano).
 + [[https://youtu.be/X9pNGhHVYg0][Bach: Pedal exercitium BWV 598]] ~ Marie-Claire Alain (órgano).
 + [[https://youtu.be/SQpLvTrT8vI][Bach: onata para viola da gamba y clave n.º 2 BWV 1028]] ~ Wieland Kuijken (viola da gamba) y Gustav Leonhardt (clave).
